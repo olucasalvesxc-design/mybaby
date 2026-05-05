@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wine-900: #2d0a0a;
+  --color-wine-950: #1a0505;
+  --color-gold-400: #fbbf24;
+  --color-gold-500: #f59e0b;
+  --color-gold-600: #d97706;
+  --color-deep-blue: #020617;
+}
+
+:root {
+  --bg-dark: #050202;
+  --accent-gold: rgba(245, 158, 11, 0.4);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg-dark);
+  color: white;
+  overflow-x: hidden;
+}
+
+.glass-dark {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.gold-glow {
+  box-shadow: 0 0 30px rgba(245, 158, 11, 0.15);
+}
+
+.text-glow {
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+.text-gold-glow {
+  text-shadow: 0 0 15px rgba(245, 158, 11, 0.4);
+}
+
+/* Redução de ruído visual para uma pegada mais premium */
+canvas {
+  pointer-events: none;
+}
